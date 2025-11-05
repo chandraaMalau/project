@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran - Bimbingan Belajar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Bimbel Keren</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="kelas.html">Kelas</a></li>
+                    <li><a href="mentor.html">Mentor</a></li>
+                    <li><a href="alumni.html">Alumni</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="registration-page">
+            <div class="container">
+                <h2>Formulir Pendaftaran</h2>
+                <form id="registration-form" class="registration-form">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Alamat Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Nomor Telepon</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="class">Pilih Kelas</label>
+                        <select id="class" name="class" required>
+                            <option value="">--Pilih Kelas--</option>
+                            <option value="matematika">Matematika SMA</option>
+                            <option value="fisika">Fisika SMA</option>
+                            <option value="kimia">Kimia SMA</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Kirim Pendaftaran</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Bimbingan Belajar Keren. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
